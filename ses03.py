@@ -21,6 +21,12 @@ def item_lengths(input_list):
     # DON'T CHANGE ANYTHING ABOVE
     # YOUR CODE BELOW
 
+length = []
+    for item in input_list:
+        item_length = len(item)
+        length.append(item_length)
+    return length
+
 
 def longest_item(input_list):
     """
@@ -43,6 +49,16 @@ def longest_item(input_list):
     """
     # DON'T CHANGE ANYTHING ABOVE
     # YOUR CODE BELOW
+
+    max_index = 0
+    max_length = len(input_list[0])
+
+    for i in range(len(input_list)):
+        if len(input_list[i]) > max_length:
+            max_length = len(input_list[i])
+            max_index = i
+
+    return max_index
 
 ## Question 6
 
@@ -73,3 +89,4 @@ def broken_factorial(n):
         accumulator *= i
     
     return accumulator
+
